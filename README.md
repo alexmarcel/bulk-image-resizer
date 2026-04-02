@@ -21,7 +21,7 @@ A high-performance, aesthetically pleasing bulk image resizing desktop applicati
 ## Setup
 
 1. **Clone the Directory**
-   Ensure you are inside the `electron` directory of the application workspace.
+   Ensure you are inside the directory of the application workspace.
 
 2. **Install Dependencies**
    Pull down the required Node libraries, `sharp`, and `electron-builder`.
