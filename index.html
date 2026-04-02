@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulk Image Resizer</title>
+    <!-- Use Inter font from Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h1 class="logo">📸 Bulk Resizer</h1>
+            
+            <div class="control-group">
+                <label for="max-size">Max Dimension (px):</label>
+                <input type="number" id="max-size" value="1024" min="10" max="10000">
+            </div>
+
+            <div class="control-group">
+                <label for="quality-slider">JPEG/WEBP Quality: <span id="quality-display">85</span></label>
+                <input type="range" id="quality-slider" min="10" max="100" value="85">
+            </div>
+
+            <div class="control-group">
+                <label for="format-select">Output Format:</label>
+                <div class="select-wrapper">
+                    <select id="format-select">
+                        <option value="JPEG">JPEG</option>
+                        <option value="PNG">PNG</option>
+                        <option value="WEBP">WEBP</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="sidebar-spacer"></div>
+
+            <button id="process-btn" class="primary-btn">Process Images</button>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-area">
+            <div class="content-wrapper">
+                <div class="toolbar">
+                    <div class="toolbar-left">
+                        <button id="add-files-btn" class="tool-btn">📄 Add Files</button>
+                        <button id="add-folder-btn" class="tool-btn">📁 Add Folder</button>
+                    </div>
+                    <button id="clear-btn" class="tool-btn danger-btn">🗑️ Clear List</button>
+                </div>
+
+                <div id="drop-zone" class="drop-zone">
+                    <div class="drop-zone-content">
+                        <span class="drop-icon">⬇️</span>
+                        <p>Drag and Drop images here...</p>
+                    </div>
+                    <div id="file-list" class="file-list hidden"></div>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-bar-container">
+                        <div id="progress-bar" class="progress-bar"></div>
+                    </div>
+                    <p id="status-label" class="status-label">Ready</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "name": "bulk-image-resizer-electron",
+  "version": "1.0.0",
+  "description": "Bulk Image Resizer (Electron)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win",
+    "pack": "electron-builder --dir"
+  },
+  "build": {
+    "appId": "com.lxm.bulkresizer",
+    "productName": "Bulk Image Resizer",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": ["nsis", "portable"]
+    }
+  },
+  "dependencies": {
+    "sharp": "^0.33.0"
+  },
+  "devDependencies": {
+    "electron": "^29.1.0",
+    "electron-builder": "^24.9.1"
+  }
+}
